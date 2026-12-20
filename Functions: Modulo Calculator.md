@@ -11,9 +11,19 @@ To write a Python program that defines a function which accepts two values and r
 5. Call the `result` function with the user-provided values.
 
 ## 🧾 Program
+def result(a, b):
+    modulo = a % b
+    print(modulo)
 
+
+a = int(input("Enter first integer: "))
+b = int(input("Enter second integer: "))
+result(a, b)
 Add code Here
 
 ## Output
-
+Enter first integer: 17
+Enter second integer: 5
+2
 ## Result
+The function result(a, b) computes the remainder of a % b and prints it using the two integer inputs provided by the user (for example, 17 % 5 gives 2).
